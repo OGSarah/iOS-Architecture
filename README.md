@@ -1,5 +1,7 @@
 # iOS Architecture & Design Patterns
 
+Currently WIP
+
 A collection of small, focused Xcode projects demonstrating architecture patterns and design patterns used in production iOS apps.
 
 Each folder is a standalone project you can open, run, and study on its own.
