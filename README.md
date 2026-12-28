@@ -123,4 +123,4 @@ Some projects use SwiftUI, others use UIKit, and a few show both side by side fo
 
 ## License
 
-Released under the [MIT License](LICENSE). © 2026 SarahUniverse
+Released under the [MIT License](LICENSE). © 2027 SarahUniverse
